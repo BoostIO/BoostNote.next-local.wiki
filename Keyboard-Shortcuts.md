@@ -8,28 +8,28 @@ Windows/Linux/macOS
 
 |Keys|Behaviour|Type
 |:--|:--|:--|
-|<kbd>Ctrl</kbd> + <kbd>N</kbd>| Create a new note | Global
+|<kbd>Ctrl</kbd> + <kbd>N</kbd>| Create a New Note | Global
 |<kbd>Ctrl</kbd> + <kbd>P</kbd>| Activate Global Search | Global
 |<kbd>Ctrl</kbd> + <kbd>R</kbd>| Reload Window | Global
-|<kbd>Ctrl</kbd> + <kbd>E</kbd>| Toggle preview mode | Global
-|<kbd>Ctrl</kbd> + <kbd>\\</kbd>| Toggle split-edit mode | Global
+|<kbd>Ctrl</kbd> + <kbd>E</kbd>| Toggle Preview Mode | Global
+|<kbd>Ctrl</kbd> + <kbd>\\</kbd>| Toggle Split/Edit Mode | Global
 |<kbd>Ctrl</kbd> + <kbd>+</kbd>| Zoom In | Global
 |<kbd>Ctrl</kbd> + <kbd>-</kbd>| Zoom Out | Global
 |<kbd>Ctrl</kbd> + <kbd>0</kbd>| Reset Zoom | Global
 |<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd>| Open Developer Tools | Global
-|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd>| Focus On Title | Global
+|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd>| Focus on Title | Global
 |<kbd>Ctrl</kbd> + <kbd>J</kbd>| Focus on Editor | Global
-|<kbd>Ctrl</kbd> + <kbd>S</kbd>| Save Current Note as | Editor
+|<kbd>Ctrl</kbd> + <kbd>S</kbd>| Save Note as | Editor
 |<kbd>Ctrl</kbd> + <kbd>F</kbd>| Activate Local Search | Editor
 |<kbd>Ctrl</kbd> + <kbd>H</kbd>| Activate Local Replace | Editor
-|<kbd>Ctrl</kbd> + <kbd>H</kbd>| Insert locale date (eg. `dd/mm/yyyy`) | Editor
-|<kbd>Ctrl</kbd> + <kbd>H</kbd>| Insert date and time (eg. `dd/mm/yyyy, hh:mm:ss AM/PM`) | Editor
+|<kbd>Ctrl</kbd> + <kbd>H</kbd>| Insert Locale Date (eg. `dd/mm/yyyy`) | Editor
+|<kbd>Ctrl</kbd> + <kbd>H</kbd>| Insert Date and Time (eg. `dd/mm/yyyy, hh:mm:ss AM/PM`) | Editor
 |<kbd>Ctrl</kbd> + <kbd>,</kbd>| Open Preferences | Editor
 |<kbd>Ctrl</kbd> + <kbd>A</kbd>| Select All | Editor
 |<kbd>Ctrl</kbd> + <kbd>X</kbd>| Cut Selection | Editor
-|<kbd>Ctrl</kbd> + <kbd>C</kbd>| Copy selection | Editor
-|<kbd>Ctrl</kbd> + <kbd>V</kbd>| Paste selection | Editor
-|<kbd>Ctrl</kbd> + <kbd>B</kbd>| Format selection to bold | Editor
-|<kbd>Ctrl</kbd> + <kbd>I</kbd>| Format selection to italic | Editor
-|<kbd>Ctrl</kbd> + <kbd>Z</kbd>| Undo Editor change | Editor
-|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd>| Redo Editor change | Editor
+|<kbd>Ctrl</kbd> + <kbd>C</kbd>| Copy Selection | Editor
+|<kbd>Ctrl</kbd> + <kbd>V</kbd>| Paste Selection | Editor
+|<kbd>Ctrl</kbd> + <kbd>B</kbd>| Format Selection to Bold | Editor
+|<kbd>Ctrl</kbd> + <kbd>I</kbd>| Format Selection to Italic | Editor
+|<kbd>Ctrl</kbd> + <kbd>Z</kbd>| Undo Editor Change | Editor
+|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd>| Redo Editor Change | Editor
