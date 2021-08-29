@@ -5,7 +5,7 @@ If you want to change common shortcuts, you can do it in `Preferences | Keymap`.
 
 Global shortcuts can be activated from anywhere, editor shortcuts are available when the editor is focused.   
 
-### Windows/Linux/macOS shortcuts
+## Windows/Linux/macOS shortcuts
 For `macOS`, <kbd>Ctrl</kbd> is replaced with <kbd>Cmd</kbd>, unless otherwise noted.
 
 |Keys|Behaviour|Type
