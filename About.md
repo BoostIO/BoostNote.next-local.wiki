@@ -48,6 +48,8 @@ Finally, users can add attachments and charts ([PlantUML](https://plantuml.com/)
   - Markdown editor
   - Markdown renderer (preview)
   - Code Syntax Highlighting
+  - Supports embedding Mathematical Expressions (Katex)
+  - Supports various diagrams (PlantUML, Charts.js, Mermaid.js, Flowchart.js)
   - Local Search and Replace
     - Supports regular expression search
     - Supports case sensitive search
