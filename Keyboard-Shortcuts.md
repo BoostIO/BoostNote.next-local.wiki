@@ -18,7 +18,7 @@ Windows/Linux/macOS
 |<kbd>Ctrl</kbd> + <kbd>0</kbd>| Reset Zoom | Global
 |<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd>| Open Developer Tools | Global
 |<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd>| Focus On Title | Global
-|<kbd>Ctrl</kbd> + <kbd>Shift</kbd>| Focus on Editor | Global
+|<kbd>Ctrl</kbd> + <kbd>J</kbd>| Focus on Editor | Global
 |<kbd>Ctrl</kbd> + <kbd>S</kbd>| Save Current Note as | Editor
 |<kbd>Ctrl</kbd> + <kbd>F</kbd>| Activate Local Search | Editor
 |<kbd>Ctrl</kbd> + <kbd>H</kbd>| Activate Local Replace | Editor
