@@ -12,7 +12,7 @@ Windows/Linux/macOS
 |<kbd>Ctrl</kbd> + <kbd>P</kbd>| Activate Global Search | Global
 |<kbd>Ctrl</kbd> + <kbd>R</kbd>| Reload Window | Global
 |<kbd>Ctrl</kbd> + <kbd>E</kbd>| Toggle preview mode | Global
-|<kbd>Ctrl</kbd> + <kbd>\</kbd>| Toggle split-edit mode | Global
+|<kbd>Ctrl</kbd> + <kbd>\\</kbd>| Toggle split-edit mode | Global
 |<kbd>Ctrl</kbd> + <kbd>+</kbd>| Zoom In | Global
 |<kbd>Ctrl</kbd> + <kbd>-</kbd>| Zoom Out | Global
 |<kbd>Ctrl</kbd> + <kbd>0</kbd>| Reset Zoom | Global
